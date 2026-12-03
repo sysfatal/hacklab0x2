@@ -75,6 +75,8 @@ Gorka Guardiola Múzquiz.
 Integral Transforms and Special Functions Volume 28, Issue 3. 2017.
 DOI: https://doi.org/10.1080/10652469.2016.1267730
 
+---
+
 # News
 
 ---
