@@ -1,7 +1,7 @@
 # Hacklab²
 
 
-This is the second iteration of the HackLab @ EIF / URJC.
+This is the second iteration of the HackLab @ [EIF](https://www.urjc.es/eif) / [URJC](https://www.urjc.es)
 
 
 # People
@@ -57,8 +57,6 @@ Roberto Calvo-Palomino et al.  Computer Networks. 2020. DOI: 10.1016/j.comnet.20
 Roberto Calvo-Palomino, Arani Bhattacharya; Gérôme Bovet, and Domenico Giustiniano. 21st IEEE International Symposium on a World of Wireless, Mobile and Multimedia Networks (WoWMoM 2020).
 
 - **Quantitative analysis of security in distributed robotic frameworks**. Enrique Soriano-Salvador, José M. Cañas Plaza. Robotics and Autonomous Systems, 2018. [PDF](https://burjcdigital.urjc.es/bitstream/handle/10115/25806/2018-robosec-analysis-repo.pdf)
-
-- **ZX: A network file system for high latency network**. Enrique Soriano-Salvador, Francisco J. Ballesteros, Gorka Guardiola Múzquiz. Software: Practice and Experience, 2018. [PDF](https://burjcdigital.urjc.es/bitstream/handle/10115/25805/2018-zx-repositorio.pdf)
 
 
 # News
