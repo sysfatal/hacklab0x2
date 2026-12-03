@@ -79,7 +79,6 @@ DOI: https://doi.org/10.1080/10652469.2016.1267730
 
 # News
 
----
 ## Open letter to the EU (one more time)
 
 Some of us have signed (another) open letter against _chatcontrol_ and massive client-side scanning:
