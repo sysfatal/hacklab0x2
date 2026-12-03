@@ -78,6 +78,15 @@ DOI: https://doi.org/10.1080/10652469.2016.1267730
 # News
 
 ---
+
+## [Open letter to the EU (one more time) ]
+_Thu Dec  3 01:05:17 PM CET 2026_
+
+Some of us have signed (another) open letter against _chatcontrol_ and massive client-side scanning:
+
+Concerns of scientists and researchers Regarding the Proposed Detection
+Measures under the Child Sexual Abuse Regulation (CSAR): [https://csa-scientist-open-letter.org/Dec2026](https://csa-scientist-open-letter.org/Dec2026)
+
 ## [New Sysfatal blog entry: eBPF fun!]
 _Mon Nov 30 05:55:07 PM CET 2026_
 
