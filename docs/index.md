@@ -99,17 +99,18 @@ _Mon Nov 30 05:55:07 PM CET 2026_
 
 APIO, which Obijuan has contributed heavily to, is featured (again) on Hackaday!
 
-- [hackaday.com/2026/10/05/the-fpga-chronicles-open-source-it/](hackaday.com/2026/10/05/the-fpga-chronicles-open-source-it/)
+- [https://hackaday.com/2026/10/05/the-fpga-chronicles-open-source-it/](https://hackaday.com/2026/10/05/the-fpga-chronicles-open-source-it/)
 
-In 2016 and 2022, Hackaday also published other two articles about his contributions to libre and open-source FPGA development:
+In 2016 and 2022, Hackaday also published other two related articles:
 
 - [https://hackaday.com/2022/02/17/fpga-starter-videos-to-help-soften-that-learning-curve/](https://hackaday.com/2022/02/17/fpga-starter-videos-to-help-soften-that-learning-curve/)
 
 - [https://hackaday.com/2026/10/05/the-fpga-chronicles-open-source-it/](https://hackaday.com/2026/10/05/the-fpga-chronicles-open-source-it/)
 
+Congrats Juan!
 
 ---
-## Paged Out! Empty Capabilities (Not Really) 
+## Paged Out! Empty Capabilities (Not Really)
 _Wed Jun 29 07:27:00 PM CEST 2026_
 
 The Sysfaltal blog entry *Empty Capabilities (Not Really)* has been published in Paged Out Issue 9!!
@@ -149,4 +150,3 @@ Where: URJC Campus de Fuenlabrada, Aula Magna, Aulario III
 **Save the date!**
 
 [https://www.criptored.es/criptoredtalks/](https://www.criptored.es/criptoredtalks/)
-
