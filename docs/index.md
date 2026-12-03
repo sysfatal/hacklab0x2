@@ -28,7 +28,7 @@ _since 2017_
 
 - **Auditable and Transparent Fully Authenticated Disk Encryption via USB Storage Interposition**. Enrique Soriano-Salvador, Gorka Guardiola Múzquiz. Submitted. [arXiv](https://arxiv.org/abs/2607.12716)
 
-- **User-space library rootkits revisited**. Enrique Soriano-Salvador, Gorka Guardiola Múzquiz, Juan González Gómez. Journal of Computer Virology and Hacking Techniques, 2026. [arXiv](https://arxiv.org/abs/2506.07827)
+- **User-space library rootkits revisited**. Enrique Soriano-Salvador, Gorka Guardiola Múzquiz, Juan González Gómez. Journal of Computer Virology and Hacking Techniques, 2026. DOI:10.1007/s11416-026-00639-8 [paper](https://link.springer.com/article/10.1007/s11416-026-00639-8) Preprint[arXiv](https://arxiv.org/abs/2506.07827)
 
 - **Desafiando la detección de rootkits de área de usuario en Linux**. Enrique Soriano-Salvador, Gorka Guardiola. RootedCON 2026. [Slides](https://gsyc.urjc.es/~esoriano/rooted26-rootkits.pdf)
 
