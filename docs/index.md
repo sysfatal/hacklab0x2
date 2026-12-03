@@ -21,7 +21,7 @@ This is the second iteration of the HackLab @ [EIF](https://www.urjc.es/eif) / [
 * David Billhardt
 
 
-# Publications
+# Assorted academic works and hacking communications
 _since 2017_
 
 - **Empty Capabilities (Not Really)**. Enrique Soriano-Salvador. Paged Out! Issue 9, Jul 2026. [PDF](https://pagedout.institute/download/PagedOut_009.pdf)
@@ -79,7 +79,7 @@ DOI: https://doi.org/10.1080/10652469.2016.1267730
 
 ---
 
-## [Open letter to the EU (one more time) ]
+#### [Open letter to the EU (one more time) ]
 _Thu Dec  3 01:05:17 PM CET 2026_
 
 Some of us have signed (another) open letter against _chatcontrol_ and massive client-side scanning:
@@ -87,14 +87,14 @@ Some of us have signed (another) open letter against _chatcontrol_ and massive c
 Concerns of scientists and researchers Regarding the Proposed Detection
 Measures under the Child Sexual Abuse Regulation (CSAR): [https://csa-scientist-open-letter.org/Dec2026](https://csa-scientist-open-letter.org/Dec2026)
 
-## [New Sysfatal blog entry: eBPF fun!]
+####  [New Sysfatal blog entry: eBPF fun!]
 _Mon Nov 30 05:55:07 PM CET 2026_
 
 Termopilas: A PoC password keylogger based on eBPF
 [https://sysfatal.github.io/termopilas.html)](https://sysfatal.github.io/termopilas.html)
 
 ---
-## [Paged Out! Empty Capabilities (Not Really) ]
+#### [Paged Out! Empty Capabilities (Not Really) ]
 _Wed Jun 29 07:27:00 PM CEST 2026_
 
 The Sysfaltal blog entry *Empty Capabilities (Not Really)* has been published in Paged Out Issue 9!!
@@ -104,14 +104,14 @@ Running VLC as root and the magic sed
 [https://sysfatal.github.io/vlc.html)](https://sysfatal.github.io/vlc.html)
 
 ---
-## [New Sysfatal blog entry: VLC fun!]
+####  [New Sysfatal blog entry: VLC fun!]
 _Wed Jun 28 05:17:00 PM CEST 2026_
 
 Running VLC as root and the magic sed
 [https://sysfatal.github.io/vlc.html)](https://sysfatal.github.io/vlc.html)
 
 ---
-## [Criptored Cybersecurity Talks 2025]
+#### [Criptored Cybersecurity Talks 2025]
 _Mon May 26 11:19:00 CEST 2025_
 
 New Criptored Cybersecurity Talks edition, organized by Hacklab²
@@ -120,7 +120,7 @@ and Criptored:
 [https://www.criptored.es/criptoredtalks/](https://www.criptored.es/criptoredtalks/)
 
 ---
-## [Criptored Cybersecurity Talks]
+#### [Criptored Cybersecurity Talks]
 _Mon Apr 15 13:11:28 CEST 2024_
 
 We are proud to announce the first edition
