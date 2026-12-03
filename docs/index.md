@@ -21,7 +21,7 @@ This is the second iteration of the HackLab @ [EIF](https://www.urjc.es/eif) / [
 * David Billhardt
 
 
-# Assorted academic works and hacking communications
+# Assorted academic and hacking publications
 _since 2017_
 
 - **Empty Capabilities (Not Really)**. Enrique Soriano-Salvador. Paged Out! Issue 9, Jul 2026. [PDF](https://pagedout.institute/download/PagedOut_009.pdf)
@@ -94,14 +94,14 @@ Termopilas: A PoC password keylogger based on eBPF
 [https://sysfatal.github.io/termopilas.html](https://sysfatal.github.io/termopilas.html)
 
 ---
-##  Obijuan's contributions (again) feaured on Hackaday!
+##  Obijuan's contributions featured (again) on Hackaday!
 _Mon Nov 30 05:55:07 PM CET 2026_
 
 APIO, which Obijuan has contributed heavily to, is featured (again) on Hackaday!
 
 - [https://hackaday.com/2026/10/05/the-fpga-chronicles-open-source-it/](https://hackaday.com/2026/10/05/the-fpga-chronicles-open-source-it/)
 
-In 2016 and 2022, Hackaday also published other two related articles:
+In 2016 and 2022, Hackaday also published two other related articles describing his work:
 
 - [https://hackaday.com/2022/02/17/fpga-starter-videos-to-help-soften-that-learning-curve/](https://hackaday.com/2022/02/17/fpga-starter-videos-to-help-soften-that-learning-curve/)
 
