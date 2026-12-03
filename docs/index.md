@@ -115,7 +115,7 @@ The Sysfaltal blog entry *Empty Capabilities (Not Really)* has been published in
 ## New Sysfatal blog entry: VLC fun
 
 Running VLC as root and the magic sed
-[https://sysfatal.github.io/vlc.html)](https://sysfatal.github.io/vlc.html)
+[https://sysfatal.github.io/vlc.html](https://sysfatal.github.io/vlc.html)
 
 ---
 ## Criptored Cybersecurity Talks 2025
@@ -123,7 +123,7 @@ Running VLC as root and the magic sed
 New Criptored Cybersecurity Talks edition, organized by Hacklab²
 and Criptored:
 
-[https://www.criptored.es/criptoredtalks/](https://www.criptored.es/criptoredtalks/)
+[https://www.criptored.es/criptoredtalks/agenda2025.png](https://www.criptored.es/criptoredtalks/agenda2025.png)
 
 ---
 ## Criptored Cybersecurity Talks 2024
