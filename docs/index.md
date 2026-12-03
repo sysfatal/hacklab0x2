@@ -58,6 +58,8 @@ _since 2017_
 
 - **SealFS: Storage-Based Tamper-Evident Logging**. Enrique Soriano-Salvador, Gorka Guardiola Múzquiz. Computers & Security, vol. 108, 2021. [DOI](https://doi.org/10.1016/j.cose.2021.102325), [PDF](https://burjcdigital.urjc.es/bitstream/handle/10115/25800/sealfs-repositorio.pdf)
 
+- **Unique on Facebook: formulation and evidence of (nano)targeting individual users with non-PII data.** José González-Cabañas et al. 2021. In Proceedings of the 21st ACM Internet Measurement Conference (IMC '21). Association for Computing Machinery, New York, NY, USA, 464–479. https://doi.org/10.1145/3487552.3487861**
+
 - **Electrosense+: Crowdsourcing radio spectrum decoding using IoT receivers**.
 Roberto Calvo-Palomino et al.  Computer Networks. 2020. DOI: 10.1016/j.comnet.2020.107231
 
