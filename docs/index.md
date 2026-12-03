@@ -6,10 +6,20 @@ This is the second iteration of the HackLab @ [EIF](https://www.urjc.es/eif) / [
 
 # People
 
+#### Researchers
+
 * [Enrique Soriano-Salvador](https://gsyc.urjc.es/~esoriano/)
 * [Gorka Guardiola Múzquiz](https://paurea.net/)
 * [Juan González Gómez (Obijuan)](https://obijuan.github.io/)
 * [Roberto Calvo Palomino](https://servicios.urjc.es/pdi/ver/roberto.calvo)
+* [José González Cabañas](https://servicios.urjc.es/pdi/ver/jose.gcabanas)
+
+#### Former students
+
+* Ismael G. Esquilichi  
+* Diego Palacios
+* David Billhardt
+
 
 # Publications
 _since 2017_
@@ -54,10 +64,14 @@ Roberto Calvo-Palomino et al.  Computer Networks. 2020. DOI: 10.1016/j.comnet.20
 - **SealFS: logs resistentes a la manipulación** (talk). Enrique Soriano-Salvador, Gorka Guardiola. RootedCON 2020. [Website](https://www.rootedcon.com/archive/rooted2020/)
 
 - **LSTM-based GNSS Spoofing Detection Using Low-cost Spectrum Sensors**.
-Roberto Calvo-Palomino, Arani Bhattacharya; Gérôme Bovet, and Domenico Giustiniano. 21st IEEE International Symposium on a World of Wireless, Mobile and Multimedia Networks (WoWMoM 2020).
+Roberto Calvo-Palomino et al. 21st IEEE International Symposium on a World of Wireless, Mobile and Multimedia Networks (WoWMoM 2020).
 
 - **Quantitative analysis of security in distributed robotic frameworks**. Enrique Soriano-Salvador, José M. Cañas Plaza. Robotics and Autonomous Systems, 2018. [PDF](https://burjcdigital.urjc.es/bitstream/handle/10115/25806/2018-robosec-analysis-repo.pdf)
 
+- **Mittag-Leffler functions, l(p) n-balls and geometric pairings**.
+Gorka Guardiola Múzquiz.
+Integral Transforms and Special Functions Volume 28, Issue 3. 2017.
+DOI: https://doi.org/10.1080/10652469.2016.1267730
 
 # News
 
