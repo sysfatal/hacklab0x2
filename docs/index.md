@@ -79,7 +79,6 @@ DOI: https://doi.org/10.1080/10652469.2016.1267730
 
 ---
 ## Open letter to the EU (one more time)
-_Thu Dec  3 01:05:17 PM CET 2026_
 
 Some of us have signed (another) open letter against _chatcontrol_ and massive client-side scanning:
 
@@ -88,14 +87,12 @@ Measures under the Child Sexual Abuse Regulation (CSAR): [https://csa-scientist-
 
 ---
 ##  New Sysfatal blog entry: eBPF fun!
-_Mon Nov 30 05:55:07 PM CET 2026_
 
 Termopilas: A PoC password keylogger based on eBPF
 [https://sysfatal.github.io/termopilas.html](https://sysfatal.github.io/termopilas.html)
 
 ---
 ##  Obijuan's contributions featured (again) on Hackaday!
-_Mon Nov 30 05:55:07 PM CET 2026_
 
 APIO, which Obijuan has contributed heavily to, is featured (again) on Hackaday!
 
@@ -111,24 +108,17 @@ Congrats Juan!
 
 ---
 ## Paged Out! Empty Capabilities (Not Really)
-_Wed Jun 29 07:27:00 PM CEST 2026_
 
 The Sysfaltal blog entry *Empty Capabilities (Not Really)* has been published in Paged Out Issue 9!!
 
-
-Running VLC as root and the magic sed
-[https://sysfatal.github.io/vlc.html)](https://sysfatal.github.io/vlc.html)
-
 ---
 ## New Sysfatal blog entry: VLC fun
-_Wed Jun 28 05:17:00 PM CEST 2026_
 
 Running VLC as root and the magic sed
 [https://sysfatal.github.io/vlc.html)](https://sysfatal.github.io/vlc.html)
 
 ---
 ## Criptored Cybersecurity Talks 2025
-_Mon May 26 11:19:00 CEST 2025_
 
 New Criptored Cybersecurity Talks edition, organized by Hacklab²
 and Criptored:
@@ -136,8 +126,7 @@ and Criptored:
 [https://www.criptored.es/criptoredtalks/](https://www.criptored.es/criptoredtalks/)
 
 ---
-## Criptored Cybersecurity Talks
-_Mon Apr 15 13:11:28 CEST 2024_
+## Criptored Cybersecurity Talks 2024
 
 We are proud to announce the first edition
 of the Criptored Cybersecurity Talks, organized by Hacklab²
@@ -150,3 +139,4 @@ Where: URJC Campus de Fuenlabrada, Aula Magna, Aulario III
 **Save the date!**
 
 [https://www.criptored.es/criptoredtalks/](https://www.criptored.es/criptoredtalks/)
+
