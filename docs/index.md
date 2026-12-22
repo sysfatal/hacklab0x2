@@ -13,6 +13,7 @@ This is the second iteration of the HackLab @ [EIF](https://www.urjc.es/eif) / [
 * [Juan González Gómez (Obijuan)](https://obijuan.github.io/)
 * [Roberto Calvo Palomino](https://servicios.urjc.es/pdi/ver/roberto.calvo)
 * [José González Cabañas](https://servicios.urjc.es/pdi/ver/jose.gcabanas)
+* [Sergio Robledo Sarrión](https://servicios.urjc.es/pdi/ver/sergio.robledo)
 
 #### Former students
 
