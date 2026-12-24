@@ -25,9 +25,11 @@ This is the second iteration of the HackLab @ [EIF](https://www.urjc.es/eif) / [
 # Assorted academic and hacking publications
 _since 2017_
 
-- **Empty Capabilities (Not Really)**. Enrique Soriano-Salvador. Paged Out! Issue 9, Jul 2026. [PDF](https://pagedout.institute/download/PagedOut_009.pdf)
+- **VLC as root and the magic sed**. Enrique Soriano-Salvador. Issue 10. Page 38. Dec 2026.ISSN: 30430534.[PDF](https://pagedout.institute/download/PagedOut_010.pdf)
 
 - **Auditable and Transparent Fully Authenticated Disk Encryption via USB Storage Interposition**. Enrique Soriano-Salvador, Gorka Guardiola Múzquiz. Submitted. [arXiv](https://arxiv.org/abs/2607.12716)
+
+- **Empty Capabilities (Not Really)**. Enrique Soriano-Salvador. Paged Out! Issue 9, Jul 2026. [PDF](https://pagedout.institute/download/PagedOut_009.pdf)
 
 - **User-space library rootkits revisited**. Enrique Soriano-Salvador, Gorka Guardiola Múzquiz, Juan González Gómez. Journal of Computer Virology and Hacking Techniques, 2026. DOI:10.1007/s11416-026-00639-8 [paper](https://link.springer.com/article/10.1007/s11416-026-00639-8) Preprint[arXiv](https://arxiv.org/abs/2506.07827)
 
@@ -79,6 +81,15 @@ DOI: https://doi.org/10.1080/10652469.2016.1267730
 ---
 
 # News
+
+---
+## Paged Out again! VLC as root and the magic sed
+
+What a joy to be able to contribute once again to Paged Out! with some little operating system tidbits. A nice Christmas gift 🎄
+
+Issue 10, Page 38: “VLC as root and the magic sed”
+
+[https://pagedout.institute/?page=issues.php](https://pagedout.institute/?page=issues.php)
 
 ---
 ## Open letter to the EU (one more time)
